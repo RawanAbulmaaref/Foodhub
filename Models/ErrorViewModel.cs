@@ -1,4 +1,4 @@
-namespace Foodhub.Models
+namespace FoodHub.Models
 {
     public class ErrorViewModel
     {
